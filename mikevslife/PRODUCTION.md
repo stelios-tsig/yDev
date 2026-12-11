@@ -139,3 +139,10 @@ Audio: sad trombone, comedic fails, then laughter and warm, cozy music.
 - Order: Ep. 1 → Ep. 3 → Ep. 2 (funny first). Post 3 before promoting the account.
 - Best time for an English-speaking (US) audience: 01:00–03:00 Greek time.
 - After 3–4 days, review Insights (views, watch-through, shares, saves).
+
+---
+
+## Backlog
+
+- **"Meet Mike"** (intro / bio episode, idea from the owner): who Mike is, how life keeps throwing things at him,
+  how he deals with them, showing he's not perfect but always gives it his best. To be written later; good as a pinned Reel.
